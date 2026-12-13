@@ -17,7 +17,8 @@
     "lint": "biome check --write",
     "prepare": "husky",
     "start": "next start",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
   },
   "config": {
     "commitizen": {

@@ -6,7 +6,7 @@
         "arguments": ["lsp-proxy"]
       },
       "settings": {
-        "config_path": "backend/biome.json",
+        "config_path": "biome.json",
         "require_config_file": true
       }
     },

@@ -1,8 +1,9 @@
 # compose file for development with postgresql
+name: next-template
 services:
   postgres:
     image: postgres:18.4-alpine
-    container_name: next-template
+    container_name: next-postgres
     volumes:
       # PostgreSQL 18+ uses a version-specific PGDATA directory, so the
       # volume must be mounted at /var/lib/postgresql instead of .../data
@@ -15,7 +16,7 @@ services:
       retries: 5
       start_period: 5s
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     environment:
       POSTGRES_USER: ${DATABASE_USER}
       POSTGRES_DB: ${DATABASE_NAME}
