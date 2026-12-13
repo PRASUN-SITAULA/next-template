@@ -1,0 +1,2 @@
+// seeder for prisma
+export {}

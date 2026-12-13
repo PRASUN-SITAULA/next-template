@@ -8,6 +8,7 @@
     "check": "ultracite check",
     "commit": "cz",
     "db:generate": "prisma generate",
+    "db:seed": "prisma db seed",
     "db:studio": "prisma studio",
     "debug": "next dev --inspect",
     "dev": "next dev",
