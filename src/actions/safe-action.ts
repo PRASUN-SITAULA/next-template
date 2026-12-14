@@ -5,7 +5,11 @@ import {
 } from "next-safe-action"
 import z, { ZodError } from "zod"
 import { Prisma } from "@/app/generated/prisma/client"
-import { authenticationMiddleware, rateLimitMiddleware } from "./middleware"
+import {
+  authenticationMiddleware,
+  publicRateLimitMiddleware,
+  rateLimitMiddleware,
+} from "./middleware"
 
 export class ActionError extends Error {}
 
@@ -49,7 +53,7 @@ const actionClient = createSafeActionClient({
   },
 })
 
-export const noAuthActionClient = actionClient
+export const noAuthActionClient = actionClient.use(publicRateLimitMiddleware)
 
 export const authActionClient = actionClient
   .use(authenticationMiddleware)

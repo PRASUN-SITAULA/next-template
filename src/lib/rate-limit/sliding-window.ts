@@ -31,10 +31,10 @@ return {1, limit - count - 1, 0}
 export async function rateLimit(
   limit: number,
   windowMs: number,
-  userId: string,
+  identifier: string,
   actionName: string
 ): Promise<{ allowed: boolean; remaining: number; retryAfterMs: number }> {
-  const key = `rl:${userId}:${actionName}`
+  const key = `rl:${identifier}:${actionName}`
   const now = Date.now()
   const windowStart = now - windowMs
   const member = `${now}:${crypto.randomUUID()}`
