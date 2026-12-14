@@ -48,7 +48,6 @@
     "react-dom": "19.3.0",
     "redis": "^6.4.0",
     "serialize-error": "^13.0.1",
-    "server-only": "^0.0.1",
     "sonner": "^2.0.8",
     "zod": "^4.6.5"
   },
